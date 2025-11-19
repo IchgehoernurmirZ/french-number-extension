@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "French Number Quiz",
+  "version": "1.0",
+  "description": "Practice French numbers with random pop-up quizzes",
+  "permissions": ["storage", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "quiz.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
